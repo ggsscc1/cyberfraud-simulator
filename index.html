@@ -1,0 +1,31 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberFraud Simulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>CyberFraud Simulator</h1>
+    <p><strong>Escenario:</strong> Recibiste este correo:</p>
+
+    <div class="email">
+      <p><b>Asunto:</b> ⚠️ Tu cuenta será suspendida</p>
+      <p>Estimado usuario, su cuenta bancaria será suspendida en 24 horas.<br>
+      Haga clic aquí para confirmar sus datos: <br>
+      <a href="http://bancomx-seguridad123.com">www.bancomx-seguridad123.com</a></p>
+    </div>
+
+    <p>¿Qué harías?</p>
+    <button onclick="respuesta(true)">✅ Es legítimo</button>
+    <button onclick="respuesta(false)">❌ Es fraude</button>
+
+    <div id="resultado"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
